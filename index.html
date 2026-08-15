@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Login</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.box{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+h1{color:#1677ff}
+input{
+    width:90%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+button{
+    padding:12px 25px;
+    border:0;
+    border-radius:8px;
+    background:#1677ff;
+    color:white;
+    font-size:16px;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h1>🔐 Login</h1>
+
+<input id="username" type="text" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+</div>
+
+  <script>
+function login(){
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if(username === "admin" && password === "1234"){
+       window.location.href = "welcome.html";
+    } else {
+        alert("Wrong username or password ❌");
+    }
+}
+</script>
+</body>
+</html>
